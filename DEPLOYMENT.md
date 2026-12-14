@@ -113,6 +113,7 @@ nano .env
 Set in `.env`:
 - `DATABASE_URL="postgresql://fwl:<your-db-password>@localhost:5432/fwl?schema=public"`
 - `JWT_SECRET="<output of: openssl rand -hex 32>"`
+- `ADMIN_REGISTRATION_CODE="<secret code required to register an admin>"`
 - leave `PORT=4000` and `HOST=127.0.0.1` as-is
 
 Then:
